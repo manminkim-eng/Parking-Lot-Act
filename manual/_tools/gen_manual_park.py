@@ -17,6 +17,7 @@ IA, IB, IC = EX['A']['in'], EX['B']['in'], EX['C']['in']
 
 VER = 'Ver-6.1'
 REL = 'v6.1.5'
+TOOL = 'v6.1.13'   # 대상 프로그램 판(2026-12-14) — 위 값은 본문 · 변경 내역의 화면 대응 판
 DATE = '2026-11-24'
 DATE0 = '2026-10-15'   # 14개 시 · 군 조례 첫 원문 대조일
 PDF = '주차장_사용자매뉴얼_Ver-6.1.pdf'
@@ -93,7 +94,7 @@ S = []
 S.append(f"""{EXTRA_CSS}<section class="ch" id="ch0"><h2><span class="n">00</span>이 매뉴얼에 대하여</h2>
 <p class="lead">{APP}는 시설물의 용도별 <b>시설면적</b>을 줄마다 넣어 <b>주차장법 시행령 [별표 1]</b>로 부설주차장 법정대수를 산정하고, 공동주택 · 오피스텔은 <b>주택건설기준 등에 관한 규정 제27조 제1항</b>으로 따로 산정해 더한 뒤, 조례 기준 · 장애인전용 · 환경친화적 자동차 전용주차구역까지 A4 산정서로 정리하는 도구입니다. 근거는 {LAW}입니다.</p>
 {K(T([
- ['대상 프로그램', f'{APP} <b>MANMIN {VER}</b>({REL}) — 탭 막대 「📘 매뉴얼」 버튼으로 이 문서가 열립니다'],
+ ['대상 프로그램', f'{APP} <b>MANMIN {VER}</b>({TOOL}) — 탭 막대 「📘 매뉴얼」 버튼으로 이 문서가 열립니다'],
  ['접속 주소', f'<a href="{APP_URL}" target="_blank" rel="noopener">manminkim-eng.github.io/Parking-Lot-Act</a>'],
  ['매뉴얼 판', f'<b>{VER}</b> (화면 표기와 같은 판 번호 · 웹 v6.1.5 대응) · {DATE} · 계산서(A4) 그림 2026-12-14 갱신(v6.1.12) · 작성 김만민 건축사(㈜대성건축사사무소)'],
  ['내려받기', f'<a href="{PDF}" download>PDF(A4)</a> · <a href="../index.html">{APP} 열기</a>'],
