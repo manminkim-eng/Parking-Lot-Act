@@ -29,7 +29,7 @@ window.__run=k=>{const e=__EX[k];closeModalDirect();goTab('main');
 window.__ex=()=>JSON.parse(JSON.stringify({in:__mmPark.state,R:__mmPark.R}));`;
 const IN=i=>`nth:#input-col > .card|${i}`, RS=i=>`nth:#result-area .card|${i}`;
 const SHOTS=[
- {id:'s01_overview',pre:"__run('A')",clip:'viewport',m:[['.tab-bar-inner','작업 탭 · 매뉴얼'],['.sum-bar','요약 스트립'],[IN(0),'공사 정보(A4 표제)'],[IN(1),'지역 · 조례'],[RS(0),'산정 결과'],['#fab-group','초기화 · 이용안내']]},
+ {id:'s01_overview',pre:"__run('A')",clip:'viewport',m:[['.tab-bar-inner','작업 탭 · 매뉴얼'],['.sum-bar','요약 스트립'],[IN(0),'공사 정보(A4 표제)'],[IN(1),'지역 · 조례'],[RS(0),'산정 결과'],['.mm-save-btn','💾 저장 · 불러오기(3-15)'],['#fab-group > .help-fab:first-child','🔄 초기화'],['#fab-group > .help-fab:last-child','이용안내 · 관련법령']]},
  {id:'s02_tabs',clip:'header.app-header',m:[['nth:.tab-bar-inner .tb|0','산정 입력 · 결과'],['nth:.tab-bar-inner .tb|1','A4 산정서'],['.tb-manual','매뉴얼'],['.hdr-right','근거 · 시행일']]},
  {id:'s03_region',clip:IN(1),m:[['#sel-jb','전북 시 · 군 조례 선택'],['#inp-city','시 · 군 · 구'],['#sel-region27','주택 지역 구분(제27조 표)'],['#inp-ordname','적용 조례명']]},
  {id:'s04_rows_a',clip:IN(2),m:[['nth:.pk-row|0','1번 줄 — 제1종 근생 450㎡'],['nth:.pk-row|1','2번 줄 — 제2종 근생 400㎡'],['nth:.pk-row|2','3번 줄 — 업무 1,200㎡'],['nth:.pk-ord|0','조례 기준 칸'],['#pk-rows + .reset-btn','＋ 용도 추가'],['#pk-rows ~ .info-box','시설면적 · 증축 · 용도변경']]},
